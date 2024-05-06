@@ -1,0 +1,1 @@
+Welkom bij de Wiki van Erfpacht058, waarin alle documentatie over de applicatie te vinden is. 
